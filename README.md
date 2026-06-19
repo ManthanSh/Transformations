@@ -1,6 +1,6 @@
 # 📝 My Medium Articles
 
-Welcome to my collection of published articles on Medium. Below you'll find articles related to **Computer Vision**, **3D Transformations**, and **Camera Calibration**.
+Welcome to collection of my published articles on Medium on the topic of Transformations. Below you'll find articles related to **Computer Vision**, **3D Transformations**, and **Camera Calibration**.
 
 ---
 
